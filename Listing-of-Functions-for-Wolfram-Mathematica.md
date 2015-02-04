@@ -7,7 +7,7 @@
 - Arguments: `m` is a multivector and `d` is a positive integer.
 
 [e[i]](wiki/ei)
-- Description: `e[i]` is used to denote the i-th basis vector of ![fig19](wiki/Intro_images/UserGuide_19.png).
+- Description: `e[i]` is used to denote the i-th basis vector of ![fig19](https://raw.githubusercontent.com/wiki/gerac83/clifford_toolbox/Intro_images/UserGuide_19.png).
 - Arguments: `i` is a integer greater than zero.
 
 [GADraw[m,v]](wiki/GADraw) **==Not implemented in version 0.7==**
