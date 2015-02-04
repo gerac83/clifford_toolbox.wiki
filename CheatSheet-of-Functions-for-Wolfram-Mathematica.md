@@ -5,7 +5,7 @@
 - Arguments: x is a positive double-precision variable.
 - Comments: The default value is `$MachineEpsilon` as given by _Mathematica_. Once changed, it can be recovered to the default value by `Clear[$SetEpsilon];`.
 
-[$SetSignature={p,q,s}](wiki/SetSignature)
+[$SetSignature={p,q,s}](https://github.com/gerac83/clifford_toolbox/wiki/SetSignature)
 - Description: Sets the indices (`p`,`q`,`s`) of the bilinear form used to define the Clifford Algebra (`s` is the index of degeneracy). It is assumed that for `i>p+q+s` we have `GeometricProduct[e[i],e[i]]=0`.
 - Arguments: `p`, `q`, `s` are positive integer values.
 - Comments: The default value is {20,0,0}. Once changed, it can be recovered to the default value by `Clear[$SetSignature];`.
