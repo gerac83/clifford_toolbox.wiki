@@ -4,14 +4,14 @@ Authors: Aragon-Camarasa, G., Aragon-Gonzalez, G.; Aragon J. L. & Rodriguez-Andr
 
 # Table of Contents
 
-[Introduction](#introduction)
-[Installation](#installation)
-  [Mathematica](#mathematica)
-  [Matlab](#matlab)
-[Getting Started in...](#getting-started-in...)
-  [Mathematica](#mathematica-1)
-  [Matlab](#matlab-1)
-[Listing of Functions (Wolfram Mathematica and Matlab)](#listing-of-functions-(wolfram-mathematica-and-matlab))
+1 [Introduction](#introduction)
+1 [Installation](#installation)
+  2 [Mathematica](#mathematica)
+  2 [Matlab](#matlab)
+1 [Getting Started in...](#getting-started-in...)
+  2 [Mathematica](#mathematica-1)
+  2 [Matlab](#matlab-1)
+1 [Listing of Functions (Wolfram Mathematica and Matlab)](#listing-of-functions-(wolfram-mathematica-and-matlab))
 
 ## Introduction
 
