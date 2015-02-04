@@ -6,12 +6,12 @@ Authors: Aragon-Camarasa, G., Aragon-Gonzalez, G.; Aragon J. L. & Rodriguez-Andr
 
 - [Introduction](#introduction)
 - [Installation](#installation)
-  - [1) Mathematica](#Mathematica)
-  - [2) Matlab](#Matlab)
-- [Getting Started in...](#Getting Started in...)
-  - [1) Mathematica](#Mathematica)
-  - [2) Matlab](#Matlab)
-- [Listing of Functions (Wolfram Mathematica and Matlab)](#Listing of Functions (Wolfram Mathematica and Matlab))
+  - [1) Mathematica](#mathematica)
+  - [2) Matlab](#matlab)
+- [Getting Started in...](#getting-started-in...)
+  - [1) Mathematica](#mathematica-1)
+  - [2) Matlab](#matlab-1)
+- [Listing of Functions (Wolfram Mathematica and Matlab)](#listing-of-functions-(wolfram-mathematica-and-matlab))
 
 ## Introduction
 
@@ -34,7 +34,7 @@ In order to install cliffordv##.m (core of the Clifford Algebra package) on any 
 
 ![math_install](wiki/Intro_images/math_install.png)
 
-To install the companion palette, select `File->Install...` again and follow the on-screen instructions. This time, _Type of Item to install_ should _Palette_; _Source_ should be the `.nb` and _Install Name_ can be any distinctive name, e.g. _Clifford Palette_.
+To install the companion palette, select `File->Install...` again and follow the on-screen instructions. This time, _Type of Item to Install_ should be _Palette_; _Source_ should be the `.nb` file (not the file with the `_src` suffix) cand _Install Name_ can be any distinctive name, e.g. _Clifford Palette_.
 
 ### Matlab
 
