@@ -33,6 +33,10 @@ This software toolbox is a collection of functions for doing general calculation
 
 ## Installation
 
+To get the toolbox, you have to clone the github repository, e.g.
+
+`git clone https://github.com/gerac83/clifford_toolbox.git clifford_toolbox`
+
 ### Mathematica
 
 In order to install cliffordv##.m (core of the Clifford Algebra package) on any platform (Windows, OS X and Linux), a session of Wolfram Mathematica must be opened. Select `File->Install...` and follow the on-screen instructions. _Type of Item to Install_ should be _Package_, _Source_ should be the `cliffordv##.m` file for the version to be installed and _Install Name_ can be any distinctive name, e.g. _clifford_. Below is shown an example of a installation in OS X:
