@@ -4,14 +4,14 @@ Authors: Aragon-Camarasa, G., Aragon-Gonzalez, G.; Aragon J. L. & Rodriguez-Andr
 
 # Table of Contents
 
-1 [Introduction](#introduction)
-1 [Installation](#installation)
-  2 [Mathematica](#mathematica)
-  2 [Matlab](#matlab)
-1 [Getting Started in...](#getting-started-in...)
-  2 [Mathematica](#mathematica-1)
-  2 [Matlab](#matlab-1)
-1 [Listing of Functions (Wolfram Mathematica and Matlab)](#listing-of-functions-(wolfram-mathematica-and-matlab))
+1. [Introduction](#introduction)
+1. [Installation](#installation)
+  2. [Mathematica](#mathematica)
+  2. [Matlab](#matlab)
+1. [Getting Started in...](#getting-started-in...)
+  2. [Mathematica](#mathematica-1)
+  2. [Matlab](#matlab-1)
+1. [Listing of Functions (Wolfram Mathematica and Matlab)](#listing-of-functions-(wolfram-mathematica-and-matlab))
 
 ## Introduction
 
@@ -30,11 +30,11 @@ This software toolbox is a collection of functions for doing general calculation
 
 ### Mathematica
 
-In order to install cliffordv##.m (core of the Clifford Algebra package) on any platform (Windows, OS X and Linux), a session of Wolfram Mathematica must be opened. Select `File->Install...` and follow the on-screen instructions. _Type of Item to Install_ should be _Package_ and _Source_ should be the `.m` file for the version to be installed. Below is shown an example of a installation in OS X:
+In order to install cliffordv##.m (core of the Clifford Algebra package) on any platform (Windows, OS X and Linux), a session of Wolfram Mathematica must be opened. Select `File->Install...` and follow the on-screen instructions. _Type of Item to Install_ should be _Package_, _Source_ should be the `cliffordv##.m` file for the version to be installed and _Install Name_ can be any distinctive name, e.g. _clifford_. Below is shown an example of a installation in OS X:
 
 ![math_install](wiki/Intro_images/math_install.png)
 
-To install the companion palette, select `File->Install...` again and follow the on-screen instructions. This time, _Type of Item to Install_ should be _Palette_; _Source_ should be the `.nb` file (not the file with the `_src` suffix) cand _Install Name_ can be any distinctive name, e.g. _Clifford Palette_.
+To install the companion palette, select `File->Install...` again and follow the on-screen instructions. This time, _Type of Item to Install_ should be _Palette_; _Source_ should be the `.nb` file (not the file with the `_src` suffix) and _Install Name_ can be any distinctive name, e.g. _Clifford Palette_.
 
 ### Matlab
 
