@@ -15,7 +15,8 @@
 1. [Getting Started in...](#getting-started-in...)
   2. [Mathematica](#mathematica-1)
   2. [Matlab](#matlab-1)
-1. [Listing of Functions (Wolfram Mathematica and Matlab)](#listing-of-functions-wolfram-mathematica-and-matlab)
+1. [Listing of Functions for Wolfram Mathematica](wiki/Listing-of-Functions-for-Wolfram-Mathematica)
+2. [Listing of Functions for Matlab](wiki/Listing-of-Functions-for-Wolfram-Mathematica)
 
 ## Introduction
 
