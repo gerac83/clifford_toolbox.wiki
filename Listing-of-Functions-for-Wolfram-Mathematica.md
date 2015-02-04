@@ -1,3 +1,13 @@
+[$SetEpsilon=x](wiki/$SetEpsilon)
+- Description: Sets the machine working precision to be used for numerical computations.
+- Arguments: x is a positive double-precision variable.
+- Comments: The default value is `10^-14`. Once changed, it can be recovered by `Clear[$SetEpsilon];`.
+
+[$SetSignature={p,q,s}](wiki/$SetSignature)
+- Description: Sets the indices (`p`,`q`,`s`) of the bilinear form used to define the Clifford Algebra (`s` is the index of degeneracy). It is assumed that for `i>p+q+s` we have `GeometricProduct[e[i],e[i]]=0`.
+- Arguments: `p`, `q`, `s` are positive integer values.
+- Comments: The default value is {20,0,0}. Once changed, it can be recovered by `Clear[$SetSignature];`.
+
 [Coeff[m,b]](wiki/Coeff)
 - Description: Extracts the coefficient of the blade `b` in the multivector `m`.
 - Arguments: `b` is a blade of grade and `m` is a multivector.
