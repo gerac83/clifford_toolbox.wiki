@@ -7,14 +7,11 @@ The Clifford algebra of the vector space ![fig1](wiki/Intro_images/UserGuide_1.p
 
 where
 
-\(\left\langle e_i,e_j\right\rangle =0\text{   }\text{if}\text{   }i=j\\
-\\
-\left\langle e_i,e_i\right\rangle =1\text{   }\text{if}\text{   }i=1,\text{...},p\\
-\\
-\left\langle e_i,e_i\right\rangle =-1\text{   }\text{if}\text{   }i=p+1,\text{...},n\)
+![fig1](wiki/Intro_images/UserGuide_5.png)
 
-Clifford.m is a package for doing general calculations with Clifford Algebra of \(R^{p,q}\), using \textit{ Mathematica} 5.0 or higher. All results
-are given in terms of the orthonormal basis vectors \(\left\{e_1,e_2,\text{...},e_n\right\}\).\\
+This software toolbox is a collection of functions for doing general calculations with Clifford Algebra of ![fig1](wiki/Intro_images/UserGuide_6.png), using _Mathematica 8.0_ or higher and _Matlab R2011a_ or higher. All results
+are given in terms of the orthonormal basis vectors ![fig1](wiki/Intro_images/UserGuide_6.png).
+
 In session with Clifford.m, basis vectors \(e_i\) are denoted by e[i]. For instance, the multivectors
 
 \(\begin{array}{c}
