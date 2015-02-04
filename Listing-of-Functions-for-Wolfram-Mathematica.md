@@ -3,7 +3,7 @@
 - Arguments: `b` is a blade of grade and `m` is a multivector.
 
 [Dual[m,d]](wiki/Dual)
-- Description: Calculates the dual of the multivector `m` in ![fig18](wiki/Intro_images/UserGuide_18.png).
+- Description: Calculates the dual of the multivector `m` in ![fig18](https://raw.githubusercontent.com/wiki/gerac83/clifford_toolbox/Intro_images/UserGuide_18.png).
 - Arguments: `m` is a multivector and `d` is a positive integer.
 
 [e[i]](wiki/ei)
@@ -11,7 +11,7 @@
 - Arguments: `i` is a integer greater than zero.
 
 [GADraw[m,v]](wiki/GADraw) **==Not implemented in version 0.7==**
-- _Description: Plots a multivector `m` in ![fig20](wiki/Intro_images/UserGuide_20.png). To change the plot's view `v`, it must be used the ViewPoint function._
+- _Description: Plots a multivector `m` in ![fig20](https://raw.githubusercontent.com/wiki/gerac83/clifford_toolbox/Intro_images/UserGuide_21.png). To change the plot's view `v`, it must be used the ViewPoint function._
 - _Arguments: `v` can be omitted and the default value is `ViewPoint->{0,1,0}`._
 
 [GeometricCos[m,n]](wiki/GeometricCos)
@@ -87,7 +87,7 @@
 - Arguments: `v` is a vector and `b` a r-blade.
 
 [Pseudoscalar[n]](wiki/Pseudoscalar)
-- Description: Gives the pseudoscalar (volume element) of ![fig21](wiki/Intro_images/UserGuide_21.png).
+- Description: Gives the pseudoscalar (volume element) of ![fig21](https://raw.githubusercontent.com/wiki/gerac83/clifford_toolbox/Intro_images/UserGuide_21.png).
 - Arguments: `n` is a positive intger.
 
 [QuaternionConjugate[q]](wiki/QuaternionConjugate)
