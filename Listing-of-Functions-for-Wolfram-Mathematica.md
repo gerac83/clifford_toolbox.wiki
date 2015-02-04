@@ -1,7 +1,3 @@
-# Listing of Functions
-
-## Mathematica
-
 [Coeff[m,b]](wiki/Coeff)
 - Description: Extracts the coefficient of the blade `b` in the multivector `m`.
 - Arguments: `b` is a blade of grade and `m` is a multivector.
