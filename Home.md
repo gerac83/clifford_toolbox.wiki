@@ -1,6 +1,10 @@
 # Clifford Toolbox for Mathematica and Matlab
 
-Authors: Aragon-Camarasa, G., Aragon-Gonzalez, G.; Aragon J. L. & Rodriguez-Andrade, M. A.
+**Authors:**
+* [Aragón-Camarasa, G.](https://github.com/gerac83)
+* [Aragón-González, G.](https://scholar.google.co.uk/citations?user=kRY33gQAAAAJ&hl=en)
+* [Aragon J. L.](http://www.fata.unam.mx/web/?q=node/6)
+* [Rodriguez-Andrade, M. A.](https://scholar.google.co.uk/citations?user=lkR2_C0AAAAJ&hl=en)
 
 # Table of Contents
 
