@@ -50,21 +50,21 @@ In session with Clifford.m, basis vectors ![fig8](wiki/Intro_images/UserGuide_8.
 
 must be written as
 
-![fig10](wiki/Intro_images/UserGuide_10.png)
+![fig10](wiki/Intro_images/eq1.png)
 
-![fig11](wiki/Intro_images/UserGuide_11.gif)
+![fig11](wiki/Intro_images/eq2.gif)
 
 Care must be taken in perserving the canonical order of the expression since we are using the commutative product * of _Mathematica_ and the input expression is automatically rewritten in canonical order. The use of the function GeometricProduct is recommended in order to avoid mistakes, for example the multivector ![fig12](wiki/Intro_images/UserGuide_12.png) must be written as
 
-![fig13](wiki/Intro_images/UserGuide_13.png)
+![fig13](wiki/Intro_images/eq3.png)
 
-![fig14](wiki/Intro_images/UserGuide_14.png)
+![fig14](wiki/Intro_images/eq4.png)
 
 But as a short cut we can type directly
 
-![fig15](wiki/Intro_images/UserGuide_15.png)
+![fig15](wiki/Intro_images/eq5.png)
 
-![fig16](wiki/Intro_images/UserGuide_16.png)
+![fig16](wiki/Intro_images/eq6.png)
 
 The signature of the bilinear form `<x,y>` can be set by using `$SetSignature={p,q,s}` (where s is the index of degeneracy; more info [here](wiki/$SetSignature). If no value is specified at the beginning of the
 session, the default is `p=20; q=0; s=0`.
