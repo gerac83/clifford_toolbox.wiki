@@ -1,6 +1,6 @@
 # Introduction
 
-The Clifford algebra of the vector space ![fig1](wiki/UserGuide_1.png) \(R^{p,q}\), with a bilinear form \(\langle x,y\rangle\) of signature $\mathit{p}$, and an orthonormal basis
+The Clifford algebra of the vector space ![fig1](wiki/Intro_images/UserGuide_1.png) \(R^{p,q}\), with a bilinear form \(\langle x,y\rangle\) of signature $\mathit{p}$, and an orthonormal basis
 \(\left\{e_1,e_2,\text{...},e_n\right\}\), \(i=1,2,\text{...},n (=p+q)\), is generated { }by \(R^{p,q}\) with the relation
 
 \(e_ie_j+e_je_i=2\left\langle e_i,e_j\right\rangle\)
