@@ -1,3 +1,5 @@
+[[TOC]]
+
 # Introduction
 
 The Clifford algebra of the vector space ![fig1](wiki/Intro_images/UserGuide_1.png), with a bilinear form `<x,y>` of signature `p`, and an orthonormal basis
