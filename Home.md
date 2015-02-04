@@ -75,7 +75,7 @@ But as a short cut we can type directly
 
 ![fig16](wiki/Intro_images/eq6.png)
 
-The signature of the bilinear form `<x,y>` can be set by using `$SetSignature={p,q,s}` (where s is the index of degeneracy; more info [here](wiki/$SetSignature). If no value is specified at the beginning of the
+The signature of the bilinear form `<x,y>` can be set by using `$SetSignature={p,q,s}` (where s is the index of degeneracy; more info [here](https://github.com/gerac83/clifford_toolbox/wiki/SetSignature). If no value is specified at the beginning of the
 session, the default is `p=20; q=0; s=0`.
 
 With the exception of the function [Dual](wiki/Dual), it is not necessary to define the dimension of the vector space ![fig17](wiki/Intro_images/UserGuide_17.png). Given two or more multivectors, the maximun dimension of the space where they are embedded is calculated automatically.
@@ -83,4 +83,3 @@ With the exception of the function [Dual](wiki/Dual), it is not necessary to def
 ### Matlab
 
 **TODO**
-
