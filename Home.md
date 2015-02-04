@@ -9,62 +9,56 @@ where
 
 ![fig5](wiki/Intro_images/UserGuide_5.gif)
 
-This software toolbox is a collection of functions for doing general calculations with Clifford Algebra of ![fig1](wiki/Intro_images/UserGuide_6.png), using _Mathematica 9.0_ or higher and _Matlab R2013a_ or higher. All results
-are given in terms of the orthonormal basis vectors ![fig6](wiki/Intro_images/UserGuide_6.png).
+This software toolbox is a collection of functions for doing general calculations with Clifford Algebra (i.e. Geometric Algebra) of ![fig6](wiki/Intro_images/UserGuide_6.png), using _Mathematica 9.0_ or higher and _Matlab R2013a_ or higher. All results are given in terms of the orthonormal basis vectors ![fig7](wiki/Intro_images/UserGuide_7.png).
 
 # Installation
 
 ## Mathematica
 
-In order to install cliffordv##.m (core of the Clifford Algebra package) on any platform (Windows, OS X and Linux), a session of Wolfram Mathematica must be opened. Select `File->Install...` and follow the on-screen instructions. Below it is shown an example:
+In order to install cliffordv##.m (core of the Clifford Algebra package) on any platform (Windows, OS X and Linux), a session of Wolfram Mathematica must be opened. Select `File->Install...` and follow the on-screen instructions. _Type of Item to Install_ should be _Package_ and _Source_ should be the `.m` file for the version to be installed. Below is shown an example of a installation in OS X:
 
-![fig7](wiki/Intro_images/math_install.png)
+![math_install](wiki/Intro_images/math_install.png)
 
-In session with Clifford.m, basis vectors \(e_i\) are denoted by e[i]. For instance, the multivectors
+To install the companion palette, select `File->Install...` again and follow the on-screen instructions. This time, _Type of Item to install_ should _Palette_; _Source_ should be the `.nb` and _Install Name_ can be any distinctive name, e.g. _Clifford Palette_.
 
-\(\begin{array}{c}
- A=a e_1+b e_2 \\
- B=1+a\times b+(5-a)e_1e_2 \\
- T=17e_1+a^2e_1e_2e_3, \\
-\end{array}\)
+## Matlab
+
+**TODO**
+
+# Getting Started in...
+
+## Mathematica
+
+In session with Clifford.m, basis vectors ![fig8](wiki/Intro_images/UserGuide_8.png) are denoted by `e[i]`. For instance, the multivectors
+
+![fig9](wiki/Intro_images/UserGuide_9.png)
 
 must be written as
 
-\begin{doublespace}
-\noindent\(\pmb{<<\text{{``}clifford.m{''}}}\)
-\end{doublespace}
+![fig10](wiki/Intro_images/UserGuide_10.png)
+![fig11](wiki/Intro_images/UserGuide_11.png)
 
-\begin{doublespace}
-\noindent\(\pmb{A=a*e[1]+b*e[2];}\\
-\pmb{B=1+a*b+(5-a)*e[1]*e[2];}\\
-\pmb{T=17*e[1]+a^2*e[1]*e[2]*e[3];}\)
-\end{doublespace}
+Care must be taken in perserving the canonical order of the expression since we are using the commutative product * of _Mathematica_ and the input expression is automatically rewritten in canonical order. The use of the function GeometricProduct is recommended in order to avoid mistakes, for example the multivector ![fig12](wiki/Intro_images/UserGuide_12.png) must be written as
 
-Care must be taken in perserving the canonical order of the expression since we are using the commutative product * of \textit{ Mathematica} and
-expresion are automatically rewritten in canocinal order. The use of the function GeometricProduct is recommended in order to avoid mistakes, thus
-for example the multivector \(B=e_1e_3e_2\) must be written as
+![fig12](wiki/Intro_images/UserGuide_12.png)
 
-\begin{doublespace}
-\noindent\(\pmb{B=\text{GeometricProduct}[e[1],e[3],e[2]]}\)
-\end{doublespace}
+![fig13](wiki/Intro_images/UserGuide_13.png)
 
-\begin{doublespace}
-\noindent\(-e_1 e_2 e_3\)
-\end{doublespace}
+![fig14](wiki/Intro_images/UserGuide_14.png)
 
 But as a short cut we can type directly
 
-\begin{doublespace}
-\noindent\(\pmb{B=-e[1]e[2]e[3]}\)
-\end{doublespace}
+![fig15](wiki/Intro_images/UserGuide_15.png)
 
-\begin{doublespace}
-\noindent\(-e_1 e_2 e_3\)
-\end{doublespace}
+![fig16](wiki/Intro_images/UserGuide_16.png)
 
-The signature of the bilinear form \(\langle x,y\rangle\) can be set by using $\$$SetSignature=p. If no value is specified at the beginning of the
-session, the default is \(p=20.\)\\
-Whit the exception of the function Dual, it is not necessary to define the dimension of the vector space \(R^{p,q}\). Given two or more multivectors,
-the maximun dimension of the space where they are embedded is calculated automatically.
+The signature of the bilinear form `<x,y>` can be set by using `$SetSignature={p,q,s}` (where s is the index of degeneracy; more info [here](wiki/SetSignature). If no value is specified at the beginning of the
+session, the default is `p=20; q=0; s=0`.
+
+With the exception of the function [Dual](wiki/Dual), it is not necessary to define the dimension of the vector space ![fig17](wiki/Intro_images/UserGuide_17.png). Given two or more multivectors, the maximun dimension of the space where they are embedded is calculated automatically.
+
+## Matlab
+
+**TODO**
 
 # Listing of Functions (Wolfram Mathematica and Matlab)
