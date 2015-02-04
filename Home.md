@@ -7,7 +7,7 @@ The Clifford algebra of the vector space ![fig1](wiki/Intro_images/UserGuide_1.p
 
 where
 
-![fig1](wiki/Intro_images/UserGuide_5.png)
+![fig1](wiki/Intro_images/UserGuide_5.gif)
 
 This software toolbox is a collection of functions for doing general calculations with Clifford Algebra of ![fig1](wiki/Intro_images/UserGuide_6.png), using _Mathematica 8.0_ or higher and _Matlab R2011a_ or higher. All results
 are given in terms of the orthonormal basis vectors ![fig1](wiki/Intro_images/UserGuide_6.png).
