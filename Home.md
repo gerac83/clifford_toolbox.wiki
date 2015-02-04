@@ -36,11 +36,10 @@ In session with Clifford.m, basis vectors ![fig8](wiki/Intro_images/UserGuide_8.
 must be written as
 
 ![fig10](wiki/Intro_images/UserGuide_10.png)
-![fig11](wiki/Intro_images/UserGuide_11.png)
+
+![fig11](wiki/Intro_images/UserGuide_11.gif)
 
 Care must be taken in perserving the canonical order of the expression since we are using the commutative product * of _Mathematica_ and the input expression is automatically rewritten in canonical order. The use of the function GeometricProduct is recommended in order to avoid mistakes, for example the multivector ![fig12](wiki/Intro_images/UserGuide_12.png) must be written as
-
-![fig12](wiki/Intro_images/UserGuide_12.png)
 
 ![fig13](wiki/Intro_images/UserGuide_13.png)
 
