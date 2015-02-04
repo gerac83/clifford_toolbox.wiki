@@ -16,7 +16,7 @@
   2. [Mathematica](#mathematica-1)
   2. [Matlab](#matlab-1)
 1. [Listing of Functions for Wolfram Mathematica](wiki/Listing-of-Functions-for-Wolfram-Mathematica)
-2. [Listing of Functions for Matlab](wiki/Listing-of-Functions-for-Wolfram-Mathematica)
+2. [Listing of Functions for Matlab](wiki/Listing-of-Functions-for-Matlab)
 
 ## Introduction
 
