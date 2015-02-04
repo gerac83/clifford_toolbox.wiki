@@ -84,4 +84,3 @@ With the exception of the function [Dual](wiki/Dual), it is not necessary to def
 
 **TODO**
 
-## Listing of Functions (Wolfram Mathematica and Matlab)
