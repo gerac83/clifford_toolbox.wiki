@@ -1,3 +1,5 @@
+**NOTE: Click on the Function name for usage examples!**
+
 [$SetEpsilon=x](wiki/$SetEpsilon)
 - Description: Sets the machine working precision to be used for numerical computations.
 - Arguments: x is a positive double-precision variable.
