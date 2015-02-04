@@ -4,8 +4,8 @@ Authors: Aragon-Camarasa, G., Aragon-Gonzalez, G.; Aragon J. L. & Rodriguez-Andr
 
 # Table of Contents
 
-- [Introduction](#Introduction)
-- [Installation](#Introduction)
+- [Introduction](#introduction)
+- [Installation](#installation)
   - [1) Mathematica](#Mathematica)
   - [2) Matlab](#Matlab)
 - [Getting Started in...](#Getting Started in...)
