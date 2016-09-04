@@ -43,6 +43,20 @@ To install the companion palette, select `File->Install...` again and follow the
 
 ### Matlab
 
+After downloading `git clone https://github.com/gerac83/clifford_toolbox.git clifford_toolbox` you must save that directory in a safe place in your computer.
+
+In order to use the core of Clifford Algebra package on any plataform (Windows, OS X and Linux), a session of MATLAB must be opened. Once there, look at the direction bar and find the path to toolbox directory you just downloaded and save in your computer, go throught ...\clifford_toolbox-master\MATLAB\cliffordv07, directory that contains the files of the core of Clifford Algebra package.
+
+![matlab_install](http://imgur.com/bnhZla4)
+
+Notice in the `Current Folder` box at the left all files and directories of the clifford## package, all of them is shown with a watermark and before you can use them you need to set the path to these files. To set path click on `Set Path` button, in the emerging window click on `Add with Subfolders` and find ...\clifford_toolbox-master\MATLAB\cliffordv07 directory, click on `Save` and that's all. 
+
+![matlab_install](http://imgur.com/bhdWj9r)
+
+Now the folders in the left box lose their watermark and clifford## package is ready to being used. To ensure that all is well DEMO type in the Command Window and press enter, a brief instance of the package will execute.
+
+![matlab_demo](http://imgur.com/ZMyAQsV)
+
 **TODO**
 
 ## Getting Started in...
