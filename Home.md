@@ -47,7 +47,7 @@ After downloading `git clone https://github.com/gerac83/clifford_toolbox.git cli
 
 In order to use the core of Clifford Algebra package on any plataform (Windows, OS X and Linux), a session of MATLAB must be opened. Once there, look at the direction bar and find the path to toolbox directory you just downloaded and save in your computer, go throught ...\clifford_toolbox-master\MATLAB\cliffordv07, directory that contains the files of the core of Clifford Algebra package.
 
-![matlab_install](http://imgur.com/bnhZla4)
+![matlab_install](http://i.imgur.com/bnhZla4.png)
 
 Notice in the `Current Folder` box at the left all files and directories of the clifford## package, all of them is shown with a watermark and before you can use them you need to set the path to these files. To set path click on `Set Path` button, in the emerging window click on `Add with Subfolders` and find ...\clifford_toolbox-master\MATLAB\cliffordv07 directory, click on `Save` and that's all. 
 
