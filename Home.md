@@ -51,11 +51,11 @@ In order to use the core of Clifford Algebra package on any plataform (Windows, 
 
 Notice in the `Current Folder` box at the left all files and directories of the clifford## package, all of them is shown with a watermark and before you can use them you need to set the path to these files. To set path click on `Set Path` button, in the emerging window click on `Add with Subfolders` and find ...\clifford_toolbox-master\MATLAB\cliffordv07 directory, click on `Save` and that's all. 
 
-![matlab_install](http://imgur.com/bhdWj9r)
+![matlab_install](http://i.imgur.com/bhdWj9r.png)
 
 Now the folders in the left box lose their watermark and clifford## package is ready to being used. To ensure that all is well DEMO type in the Command Window and press enter, a brief instance of the package will execute.
 
-![matlab_demo](http://imgur.com/ZMyAQsV)
+![matlab_demo](http://i.imgur.com/ZMyAQsV.png)
 
 **TODO**
 
